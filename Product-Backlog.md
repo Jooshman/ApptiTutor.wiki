@@ -1,4 +1,4 @@
-Project Backlog: ApptiTutor
+Product Backlog: ApptiTutor
 Team 12
 Daniel Cruz, Himal King, Nick Schumacher, Josh Stuckey, Michelle Young
 
